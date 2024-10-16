@@ -2,13 +2,13 @@
 ## Remove
 ### ALTER TABLE properties
 ### DROP CONSTRAINT IF EXISTS prop_id_pkey;
-<Br>
+<Br/>
 ### ALTER TABLE properties
 ### DROP COLUMN id;
-<Br>
+<Br/>
 ### ALTER TABLE properties
 ### ADD COLUMN id SERIAL PRIMARY KEY;
-<Br>
+<Br/>
 ## New
 ### CREATE INDEX properties_id_idx ON properties (id);
 
